@@ -1,0 +1,33 @@
+name: Build Android APK
+
+on:
+  workflow_dispatch: # Allows manual trigger
+
+jobs:
+  build:
+    runs-on: windows-latest
+
+    steps:
+    - name: Checkout Code
+      uses: actions/checkout@v3
+
+    - name: Setup .NET
+      uses: actions/setup-dotnet@v3
+      with:
+        dotnet-version: 8.0.x
+
+    - name: Install MAUI Workload
+      run: dotnet workload install maui-android
+
+    - name: Build APK
+      # This builds the Signed APK. 
+      # Because you initialized git inside the project folder, 
+      # the .csproj is at the root.
+      run: dotnet publish "rfid windows app.csproj" -f net8.0-android -c Release -p:AndroidPackageFormat=apk
+
+    - name: Upload APK
+      uses: actions/upload-artifact@v4
+      with:
+        name: rfid-app-apk
+        path: |
+          **/*-Signed.apk
