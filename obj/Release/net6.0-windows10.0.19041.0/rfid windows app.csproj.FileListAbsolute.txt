@@ -1,0 +1,26 @@
+C:\Users\MaxMakhiwa\source\repos\rfid windows app\rfid windows app\bin\Release\net6.0-windows10.0.19041.0\rfid windows app.exe
+C:\Users\MaxMakhiwa\source\repos\rfid windows app\rfid windows app\bin\Release\net6.0-windows10.0.19041.0\rfid windows app.dll.config
+C:\Users\MaxMakhiwa\source\repos\rfid windows app\rfid windows app\bin\Release\net6.0-windows10.0.19041.0\rfid windows app.deps.json
+C:\Users\MaxMakhiwa\source\repos\rfid windows app\rfid windows app\bin\Release\net6.0-windows10.0.19041.0\rfid windows app.runtimeconfig.json
+C:\Users\MaxMakhiwa\source\repos\rfid windows app\rfid windows app\bin\Release\net6.0-windows10.0.19041.0\rfid windows app.dll
+C:\Users\MaxMakhiwa\source\repos\rfid windows app\rfid windows app\bin\Release\net6.0-windows10.0.19041.0\rfid windows app.pdb
+C:\Users\MaxMakhiwa\source\repos\rfid windows app\rfid windows app\bin\Release\net6.0-windows10.0.19041.0\InTheHand.BluetoothLE.dll
+C:\Users\MaxMakhiwa\source\repos\rfid windows app\rfid windows app\bin\Release\net6.0-windows10.0.19041.0\Newtonsoft.Json.dll
+C:\Users\MaxMakhiwa\source\repos\rfid windows app\rfid windows app\bin\Release\net6.0-windows10.0.19041.0\Microsoft.Windows.SDK.NET.dll
+C:\Users\MaxMakhiwa\source\repos\rfid windows app\rfid windows app\bin\Release\net6.0-windows10.0.19041.0\WinRT.Runtime.dll
+C:\Users\MaxMakhiwa\source\repos\rfid windows app\rfid windows app\obj\Release\net6.0-windows10.0.19041.0\rfid windows app.csproj.AssemblyReference.cache
+C:\Users\MaxMakhiwa\source\repos\rfid windows app\rfid windows app\obj\Release\net6.0-windows10.0.19041.0\MainWindow.baml
+C:\Users\MaxMakhiwa\source\repos\rfid windows app\rfid windows app\obj\Release\net6.0-windows10.0.19041.0\MainWindow.g.cs
+C:\Users\MaxMakhiwa\source\repos\rfid windows app\rfid windows app\obj\Release\net6.0-windows10.0.19041.0\App.g.cs
+C:\Users\MaxMakhiwa\source\repos\rfid windows app\rfid windows app\obj\Release\net6.0-windows10.0.19041.0\rfid windows app_MarkupCompile.cache
+C:\Users\MaxMakhiwa\source\repos\rfid windows app\rfid windows app\obj\Release\net6.0-windows10.0.19041.0\rfid windows app.g.resources
+C:\Users\MaxMakhiwa\source\repos\rfid windows app\rfid windows app\obj\Release\net6.0-windows10.0.19041.0\rfid windows app.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\MaxMakhiwa\source\repos\rfid windows app\rfid windows app\obj\Release\net6.0-windows10.0.19041.0\rfid windows app.AssemblyInfoInputs.cache
+C:\Users\MaxMakhiwa\source\repos\rfid windows app\rfid windows app\obj\Release\net6.0-windows10.0.19041.0\rfid windows app.AssemblyInfo.cs
+C:\Users\MaxMakhiwa\source\repos\rfid windows app\rfid windows app\obj\Release\net6.0-windows10.0.19041.0\rfid windows app.csproj.CoreCompileInputs.cache
+C:\Users\MaxMakhiwa\source\repos\rfid windows app\rfid windows app\obj\Release\net6.0-windows10.0.19041.0\rfid win.144BBB7F.Up2Date
+C:\Users\MaxMakhiwa\source\repos\rfid windows app\rfid windows app\obj\Release\net6.0-windows10.0.19041.0\rfid windows app.dll
+C:\Users\MaxMakhiwa\source\repos\rfid windows app\rfid windows app\obj\Release\net6.0-windows10.0.19041.0\refint\rfid windows app.dll
+C:\Users\MaxMakhiwa\source\repos\rfid windows app\rfid windows app\obj\Release\net6.0-windows10.0.19041.0\rfid windows app.pdb
+C:\Users\MaxMakhiwa\source\repos\rfid windows app\rfid windows app\obj\Release\net6.0-windows10.0.19041.0\rfid windows app.genruntimeconfig.cache
+C:\Users\MaxMakhiwa\source\repos\rfid windows app\rfid windows app\obj\Release\net6.0-windows10.0.19041.0\ref\rfid windows app.dll

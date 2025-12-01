@@ -1,0 +1,10 @@
+C:\DRIVER\application\rfid windows app.exe
+C:\DRIVER\application\rfid windows app.dll
+C:\DRIVER\application\rfid windows app.deps.json
+C:\DRIVER\application\rfid windows app.runtimeconfig.json
+C:\DRIVER\application\rfid windows app.dll.config
+C:\DRIVER\application\rfid windows app.pdb
+C:\DRIVER\application\Microsoft.Windows.SDK.NET.dll
+C:\DRIVER\application\WinRT.Runtime.dll
+C:\DRIVER\application\InTheHand.BluetoothLE.dll
+C:\DRIVER\application\Newtonsoft.Json.dll

@@ -1,0 +1,10 @@
+C:\Users\MaxMakhiwa\source\repos\rfid windows app\rfid windows app\bin\Release\net6.0-windows10.0.19041.0\publish\rfid windows app.exe
+C:\Users\MaxMakhiwa\source\repos\rfid windows app\rfid windows app\bin\Release\net6.0-windows10.0.19041.0\publish\rfid windows app.dll
+C:\Users\MaxMakhiwa\source\repos\rfid windows app\rfid windows app\bin\Release\net6.0-windows10.0.19041.0\publish\rfid windows app.deps.json
+C:\Users\MaxMakhiwa\source\repos\rfid windows app\rfid windows app\bin\Release\net6.0-windows10.0.19041.0\publish\rfid windows app.runtimeconfig.json
+C:\Users\MaxMakhiwa\source\repos\rfid windows app\rfid windows app\bin\Release\net6.0-windows10.0.19041.0\publish\rfid windows app.dll.config
+C:\Users\MaxMakhiwa\source\repos\rfid windows app\rfid windows app\bin\Release\net6.0-windows10.0.19041.0\publish\rfid windows app.pdb
+C:\Users\MaxMakhiwa\source\repos\rfid windows app\rfid windows app\bin\Release\net6.0-windows10.0.19041.0\publish\Microsoft.Windows.SDK.NET.dll
+C:\Users\MaxMakhiwa\source\repos\rfid windows app\rfid windows app\bin\Release\net6.0-windows10.0.19041.0\publish\WinRT.Runtime.dll
+C:\Users\MaxMakhiwa\source\repos\rfid windows app\rfid windows app\bin\Release\net6.0-windows10.0.19041.0\publish\InTheHand.BluetoothLE.dll
+C:\Users\MaxMakhiwa\source\repos\rfid windows app\rfid windows app\bin\Release\net6.0-windows10.0.19041.0\publish\Newtonsoft.Json.dll

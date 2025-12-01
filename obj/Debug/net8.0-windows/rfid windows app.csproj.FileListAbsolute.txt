@@ -1,0 +1,27 @@
+C:\Users\MaxMakhiwa\source\repos\rfid windows app\rfid windows app\bin\Debug\net8.0-windows\rfid windows app.exe
+C:\Users\MaxMakhiwa\source\repos\rfid windows app\rfid windows app\bin\Debug\net8.0-windows\rfid windows app.dll.config
+C:\Users\MaxMakhiwa\source\repos\rfid windows app\rfid windows app\bin\Debug\net8.0-windows\rfid windows app.deps.json
+C:\Users\MaxMakhiwa\source\repos\rfid windows app\rfid windows app\bin\Debug\net8.0-windows\rfid windows app.runtimeconfig.json
+C:\Users\MaxMakhiwa\source\repos\rfid windows app\rfid windows app\bin\Debug\net8.0-windows\rfid windows app.dll
+C:\Users\MaxMakhiwa\source\repos\rfid windows app\rfid windows app\bin\Debug\net8.0-windows\rfid windows app.pdb
+C:\Users\MaxMakhiwa\source\repos\rfid windows app\rfid windows app\bin\Debug\net8.0-windows\Newtonsoft.Json.dll
+C:\Users\MaxMakhiwa\source\repos\rfid windows app\rfid windows app\obj\Debug\net8.0-windows\rfid windows app.csproj.AssemblyReference.cache
+C:\Users\MaxMakhiwa\source\repos\rfid windows app\rfid windows app\obj\Debug\net8.0-windows\MainWindow.baml
+C:\Users\MaxMakhiwa\source\repos\rfid windows app\rfid windows app\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\MaxMakhiwa\source\repos\rfid windows app\rfid windows app\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\MaxMakhiwa\source\repos\rfid windows app\rfid windows app\obj\Debug\net8.0-windows\rfid windows app_MarkupCompile.cache
+C:\Users\MaxMakhiwa\source\repos\rfid windows app\rfid windows app\obj\Debug\net8.0-windows\rfid windows app.g.resources
+C:\Users\MaxMakhiwa\source\repos\rfid windows app\rfid windows app\obj\Debug\net8.0-windows\rfid windows app.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\MaxMakhiwa\source\repos\rfid windows app\rfid windows app\obj\Debug\net8.0-windows\rfid windows app.AssemblyInfoInputs.cache
+C:\Users\MaxMakhiwa\source\repos\rfid windows app\rfid windows app\obj\Debug\net8.0-windows\rfid windows app.AssemblyInfo.cs
+C:\Users\MaxMakhiwa\source\repos\rfid windows app\rfid windows app\obj\Debug\net8.0-windows\rfid windows app.csproj.CoreCompileInputs.cache
+C:\Users\MaxMakhiwa\source\repos\rfid windows app\rfid windows app\obj\Debug\net8.0-windows\rfid win.144BBB7F.Up2Date
+C:\Users\MaxMakhiwa\source\repos\rfid windows app\rfid windows app\obj\Debug\net8.0-windows\rfid windows app.dll
+C:\Users\MaxMakhiwa\source\repos\rfid windows app\rfid windows app\obj\Debug\net8.0-windows\refint\rfid windows app.dll
+C:\Users\MaxMakhiwa\source\repos\rfid windows app\rfid windows app\obj\Debug\net8.0-windows\rfid windows app.pdb
+C:\Users\MaxMakhiwa\source\repos\rfid windows app\rfid windows app\obj\Debug\net8.0-windows\rfid windows app.genruntimeconfig.cache
+C:\Users\MaxMakhiwa\source\repos\rfid windows app\rfid windows app\obj\Debug\net8.0-windows\ref\rfid windows app.dll
+C:\Users\MaxMakhiwa\source\repos\rfid windows app\rfid windows app\bin\Debug\net8.0-windows\Plugin.BLE.dll
+C:\Users\MaxMakhiwa\source\repos\rfid windows app\rfid windows app\bin\Debug\net8.0-windows\InTheHand.BluetoothLE.dll
+C:\Users\MaxMakhiwa\source\repos\rfid windows app\rfid windows app\bin\Debug\net8.0-windows\Linux.Bluetooth.dll
+C:\Users\MaxMakhiwa\source\repos\rfid windows app\rfid windows app\bin\Debug\net8.0-windows\Tmds.DBus.dll

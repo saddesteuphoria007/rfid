@@ -1,0 +1,163 @@
+﻿<Window x:Class="RfidBluetoothDemo.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d"
+        Title="RFID → Zoho Inventory Sync"
+        Height="650"
+        Width="1000"
+        WindowStartupLocation="CenterScreen"
+        Background="#f4f4f4">
+
+    <Grid Margin="20">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="128*"/>
+            <ColumnDefinition Width="95*"/>
+            <ColumnDefinition Width="97*"/>
+        </Grid.ColumnDefinitions>
+
+        <!-- LEFT PANEL -->
+        <Border Grid.Column="0"
+                Background="White"
+                CornerRadius="10"
+                Padding="20"
+                BorderBrush="#ddd"
+                BorderThickness="1" Grid.ColumnSpan="2" Margin="-11,12,280,-8">
+
+            <StackPanel>
+
+                <TextBlock Text="RFID Scanner"
+                           FontSize="22"
+                           FontWeight="Bold"
+                           Margin="0 0 0 10"/>
+
+                <StackPanel Orientation="Horizontal" Margin="0 5 0 15">
+                    <Button x:Name="BtnScanBt"
+                            Content="Start Scan"
+                            Width="120"
+                            Height="35"
+                            Margin="0 0 10 0"
+                            Click="BtnScanBt_Click"/>
+
+                    <Button x:Name="BtnStopBt"
+                            Content="Stop"
+                            Width="120"
+                            Height="35"
+                            IsEnabled="False"
+                            Click="BtnStopBt_Click"/>
+
+                    <Button x:Name="BtnRefreshBt"
+                            Content="Refresh Reader"
+                            Width="94"
+                            Height="35"
+                            Margin="10 0 0 0"
+                            Click="BtnRefreshBt_Click"/>
+                </StackPanel>
+
+                <!-- BLUETOOTH SECTION -->
+                <TextBlock Text="Bluetooth Devices"
+                           FontSize="18"
+                           FontWeight="Bold"
+                           Margin="0 20 0 5"/>
+
+                <StackPanel Orientation="Horizontal" Margin="0 5 0 10">
+                    <Button x:Name="BtnScanBluetooth"
+                            Content="Scan Devices"
+                            Width="120"
+                            Height="35"
+                            Click="BtnScanBluetooth_Click"/>
+
+                    <Button x:Name="BtnClearBluetoothLog"
+                            Content="Clear Log"
+                            Width="120"
+                            Height="35"
+                            Margin="10 0 0 0"
+                            Click="BtnClearBluetoothLog_Click"/>
+                </StackPanel>
+
+                <ListBox x:Name="ListBluetoothDevices"
+                         Height="150"
+                         Background="#fafafa"
+                         BorderBrush="#ccc"
+                         BorderThickness="1"
+                         SelectionChanged="ListBluetoothDevices_SelectionChanged" d:ItemsSource="{d:SampleData ItemCount=5}"/>
+
+                <!-- RFID Tags List -->
+                <TextBlock Text="RFID Tags Detected:"
+                           FontWeight="Bold"
+                           Margin="0 10 0 5"/>
+
+                <ListBox x:Name="ListRfidTags"
+                         Height="250"
+                         Background="#fafafa"
+                         BorderBrush="#ccc"
+                         BorderThickness="1"/>
+            </StackPanel>
+        </Border>
+
+
+        <!-- RIGHT PANEL -->
+        <Border Grid.Column="1"
+                Background="White"
+                CornerRadius="10"
+                Padding="20"
+                BorderBrush="#ddd"
+                BorderThickness="1"
+                Margin="20,7,0,0" Grid.ColumnSpan="2">
+
+            <StackPanel>
+
+                <TextBlock Text="Zoho Inventory"
+                           FontSize="22"
+                           FontWeight="Bold"
+                           Margin="0 0 0 10" Width="171"/>
+
+                <StackPanel Orientation="Horizontal" Margin="0 5 0 15">
+                    <Button x:Name="BtnPullZoho"
+                            Content="Pull Items"
+                            Width="248"
+                            Height="35"
+                            Click="BtnPullZoho_Click"/>
+                    <Button x:Name="BtnPushZoho"
+                            Content="Push RFID Tags"
+                            Width="264"
+                            Height="35"
+                            Click="BtnPushZoho_Click" RenderTransformOrigin="0.5,0.5">
+                        <Button.RenderTransform>
+                            <TransformGroup>
+                                <ScaleTransform/>
+                                <SkewTransform/>
+                                <RotateTransform Angle="0.623"/>
+                                <TranslateTransform/>
+                            </TransformGroup>
+                        </Button.RenderTransform>
+                    </Button>
+                </StackPanel>
+
+                <TextBlock Text="Zoho Inventory Items:"
+                           FontWeight="Bold"
+                           Margin="0 10 0 5" Width="141"/>
+
+                <ListBox x:Name="ListZohoItems"
+                         Height="250"
+                         Background="#fafafa"
+                         BorderBrush="#ccc"
+                         BorderThickness="1" Width="452"/>
+
+                <TextBlock Text="Log Output:"
+                           FontWeight="Bold"
+                           Margin="0 20 0 5" Width="72"/>
+
+                <TextBox x:Name="TxtLog"
+                         Height="120"
+                         Background="#111"
+                         Foreground="Lime"
+                         FontFamily="Consolas"
+                         TextWrapping="Wrap"
+                         VerticalScrollBarVisibility="Auto" Width="380"/>
+            </StackPanel>
+        </Border>
+
+    </Grid>
+</Window>

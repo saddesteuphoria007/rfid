@@ -1,0 +1,45 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Package
+    xmlns="http://schemas.microsoft.com/appx/manifest/foundation/windows10"
+    xmlns:uap="http://schemas.microsoft.com/appx/manifest/uap/windows10"
+    xmlns:rescap="http://schemas.microsoft.com/appx/manifest/foundation/windows10/restrictedcapabilities"
+    IgnorableNamespaces="uap mp rescap">
+
+	<Identity Name="YourCompany.YourApp"
+			  Publisher="CN=YourName"
+			  Version="1.0.0.0"
+			  ProcessorArchitecture="x64" />
+
+	<Properties>
+		<DisplayName>Your App</DisplayName>
+		<PublisherDisplayName>Your Company</PublisherDisplayName>
+		<Logo>Assets\StoreLogo.png</Logo>
+	</Properties>
+
+	<Dependencies>
+		<TargetDeviceFamily Name="Windows.Desktop"
+							MinVersion="10.0.19041.0"
+							MaxVersionTested="10.0.25463.0" />
+	</Dependencies>
+
+	<Capabilities>
+		<Capability Name="internetClient" />
+		<rescap:Capability Name="bluetooth" />
+		<rescap:Capability Name="bluetooth.genericAttributeProfile" />
+		<Capability Name="privateNetworkClientServer" />
+		<Capability Name="proximity" />
+	</Capabilities>
+
+	<Applications>
+		<Application Id="App"
+					 Executable="$targetnametoken$.exe"
+					 EntryPoint="YourApp.App">
+			<uap:VisualElements DisplayName="Your App"
+								Square150x150Logo="Assets\Logo.png"
+								Square44x44Logo="Assets\SmallLogo.png"
+								Description="MAUI Windows App"
+								BackgroundColor="transparent">
+			</uap:VisualElements>
+		</Application>
+	</Applications>
+</Package>
